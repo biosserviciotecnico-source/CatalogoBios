@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo BIOS</title>
+
+  <!-- Fuente elegante -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      height: 100vh;
+      overflow: hidden;
+
+      /* Fondo amarillo degradado a blanco */
+      background: linear-gradient(to bottom, #F9E79F, #FFFFFF);
+    }
+
+    /* Barra superior */
+    .navbar {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: #000;
+      color: #fff;
+      text-align: center;
+      padding: 14px 0;
+      font-size: 2rem;
+      font-weight: 600;
+      letter-spacing: 4px;
+      z-index: 1000;
+      user-select: none;
+    }
+
+    /* Contenedor del visor */
+    .viewer {
+      position: absolute;
+      top: 60px;
+      width: 100%;
+      height: calc(100vh - 60px);
+    }
+
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    /* Responsivo móvil */
+    @media (max-width: 768px) {
+      .navbar {
+        font-size: 1.6rem;
+        padding: 12px 0;
+      }
+      .viewer {
+        top: 50px;
+        height: calc(100vh - 50px);
+      }
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <div class="navbar">BIOS</div>
+
+  <div class="viewer">
+    <iframe src="https://drive.google.com/file/d/1tmXmgqELzWLgBWvdyXm0FaUGi8ehLSic/preview"></iframe>
+  </div>
+
+</body>
+</html>
